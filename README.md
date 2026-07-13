@@ -1,6 +1,8 @@
 8086tiny-c128
 =============
 
+![Screenshot of C128 booting FreeDOS](images/vice-screen-2026071221383138.png)
+
 8086tiny-c128 port of Adrian Cable's 8086tiny to the Commodore 128. This is currently a work in progress
 and while the current version should work on native hardware, it is currently most useful in an emulator
 such as VICE in "warp" mode.
